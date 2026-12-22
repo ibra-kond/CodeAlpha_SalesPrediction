@@ -6,7 +6,7 @@ allocation within limits. Built for the **CodeAlpha Data Science internship, Tas
 > **Educational model, associations only.** 200 markets, no date, no proof of cause. The software is
 > built to production standards; the *model* is not fit for real budget decisions. See [Limits](#limits).
 
-**Live demo**: _add your Streamlit link here_
+**Live demo**: https://codealphasalesprediction-vcwppgcnwdvrhycyhw8cvp.streamlit.app/
 
 ![Application](docs/app.png)
 

@@ -17,7 +17,7 @@ What I want to be honest about:
 
 Built with scikit-learn, FastAPI and Streamlit, with tests and Docker files.
 
-Code: [GitHub link]
+Code: https://github.com/ibra-kond/CodeAlpha_SalesPrediction
 
 #CodeAlpha #DataScience #MachineLearning #Marketing
 
