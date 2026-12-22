@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.env
+logs/
+models/candidate/
+
+# Source licence is unknown: the CSV must be downloaded, see README.md
+data/raw/*.csv
